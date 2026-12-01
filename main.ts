@@ -1,4 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
-const line: string = "My smart fridge wants Wi-Fi, an account and a firmware update before it will admit the milk is off.";
+
+const setup: string = "My smart fridge missed the spoiled milk";
+const snap: string = "yet reported the midnight cheesecake to my insurer.";
+const line: string = setup + " " + snap;
+
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line, "utf8");
